@@ -1,7 +1,7 @@
 # 🍄 Hi there, I'm ChampinonDev!
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/EQrj0g1bsuoAAAAC/young-neil.gif" width="440" />
+  <img src="https://media1.tenor.com/m/EQrj0g1bsuoAAAAC/young-neil.gif" width="420" />
 </p>
 
 ### 🎯 FOSS Translator & Android Contributor
