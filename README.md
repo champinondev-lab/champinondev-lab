@@ -17,7 +17,7 @@ Welcome to my GitHub headquarters! I focus on localization and interface polishi
 
 ---
 
-### 📦 Projects I'm Working Diary
+### 📦 Projects i work on daily
 - **[Echo Music](https://github.com/EchoMusicApp/Echo-Music):**
 - **[Android-DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup):**
 
