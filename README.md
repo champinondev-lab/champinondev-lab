@@ -30,5 +30,5 @@ Welcome to my GitHub headquarters! I focus on localization and interface polishi
 ---
 
 <p align="center">
-  <img src="https://vercel.app" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=champinondev-lab&rank_icon=github&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=champinondev-lab&rank_icon=github&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=dark)" alt="GitHub Stats" />
 </p>
