@@ -1,4 +1,4 @@
-# 🍄 Hi there, I'm ChampinonDev!
+# 👋 Hi there, I'm ChampinonDev!
 
 <p align="center">
   <img src="https://media1.tenor.com/m/EQrj0g1bsuoAAAAC/young-neil.gif" width="420" />
@@ -29,6 +29,8 @@ Welcome to my GitHub headquarters! I focus on localization and interface polishi
 
 ---
 
+### 🍄 Why do I use Young Neil? 
+- **I think I identify with Young Neil because we are both weird, shy, and silly guys. When I created my profile, I knew exactly what my profile picture was going to be!**
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=champinondev-lab&rank_icon=github&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=champinondev-lab&rank_icon=github&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=dark)" alt="GitHub Stats" />
 </p>
