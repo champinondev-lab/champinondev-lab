@@ -25,7 +25,7 @@ Welcome to my GitHub headquarters! I focus on localization and interface polishi
 
 ### 🌐 Me
 - **My Weblate Dashboard:** [champiñon_traduc](https://hosted.weblate.org/user/champi%C3%B1on_traduc/)
-- **My Philosophy:** *«Al que madruga, Weblate le ayuda... o algo así era el refrán técnico».* 🦋🛠️
+- **My Philosophy:** *«Al que madruga, Weblate le ayuda... o algo así era el refrán técnico».* (The early bird gets the Weblate or smth) 🦋🛠️
 
 ---
 
